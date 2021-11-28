@@ -10,4 +10,4 @@
 | style | A code that is related to styling |
 | test | Adding new test or making changes to existing test |
 
-- Example: [chore] - remove styled-component package
+- Example: chore:remove styled-component package
