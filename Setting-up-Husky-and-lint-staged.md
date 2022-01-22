@@ -20,5 +20,6 @@ The above code will run Prettier and ESLint rules against all js,jsx,ts,tsx stag
 
 ### References:
 https://viblo.asia/p/nang-cao-chat-luong-code-va-hieu-qua-lam-viec-nhom-voi-husky-lint-staged-commitlint-4dbZNnMnZYM
+
 https://dev.to/botreetechnologies/setting-up-husky-pre-commit-hook-with-eslint-prettier-and-lint-staged-for-react-and-react-native-d05
 
