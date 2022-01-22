@@ -1,6 +1,8 @@
 ### Install
 Note: Make sure that you installed Eslint and Prettier in project.
+
 `npm i -D husky lint-staged`
+
 ### Setting up Husky pre-commit hook and lint-staged
 `npx husky install`
 
