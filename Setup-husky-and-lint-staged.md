@@ -1,0 +1,18 @@
+### Install
+Note: Make sure that you installed Eslint and Prettier in project.
+`npm i -D husky lint-staged`
+### Setting up Husky pre-commit hook and lint-staged
+`npx husky install`
+
+`npx husky add .husky/pre-commit "npx --no-install lint-staged"`
+
+Open your package.json file and add the code that I have specified at the same level as dependencies.
+```
+"lint-staged": {
+    "*.{js,jsx,ts,tsx}": [
+      "prettier --write",
+      "eslint --fix"
+    ]
+},
+```
+The above code will run Prettier and ESLint rules against all js,jsx,ts,tsx staged files. You can also specify more file extensions or you can write a script for a specific folder you want.
