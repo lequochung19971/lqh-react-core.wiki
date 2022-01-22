@@ -18,6 +18,16 @@ Open your package.json file and add the code that I have specified at the same l
 ```
 The above code will run Prettier and ESLint rules against all js,jsx,ts,tsx staged files. You can also specify more file extensions or you can write a script for a specific folder you want.
 
+Add `postinstall` to make sure that automatically install husky after `npm install` command is complete.
+```
+"scripts": {
+...
+   "postinstall": "husky install"
+}
+```
+
+
+
 ### References:
 https://viblo.asia/p/nang-cao-chat-luong-code-va-hieu-qua-lam-viec-nhom-voi-husky-lint-staged-commitlint-4dbZNnMnZYM
 
