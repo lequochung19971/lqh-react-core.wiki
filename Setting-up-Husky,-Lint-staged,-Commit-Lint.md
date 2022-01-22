@@ -1,4 +1,5 @@
 Note: Make sure that you installed Eslint and Prettier in the project.
+## Husky and Lint Staged
 ### Install
 `npm i -D husky lint-staged`
 
@@ -26,7 +27,22 @@ Add `postinstall` to make sure that automatically install husky after `npm insta
 }
 ```
 
+## Commit messages to follow [CommitLint](https://github.com/conventional-changelog/commitlint)
+### Install CommitLink
+`npm install --save-dev @commitlint/{config-conventional,cli}`
 
+### Configure commitlint to use conventional config
+`echo "module.exports = {extends: ['@commitlint/config-conventional']}" > commitlint.config.js`
+- This command above to create commitlint.config.js file
+### Add hook in Husky
+`npx husky add .husky/commit-msg "npx --no -- commitlint --edit $1"`
+- Result:
+```
+#!/bin/sh
+. "$(dirname "$0")/_/husky.sh"
+
+npx --no-install lint-staged
+```
 
 ### References:
 https://viblo.asia/p/nang-cao-chat-luong-code-va-hieu-qua-lam-viec-nhom-voi-husky-lint-staged-commitlint-4dbZNnMnZYM
