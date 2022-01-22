@@ -1,4 +1,3 @@
-# Setting up Husky pre-commit hook 
 Note: Make sure that you installed Eslint and Prettier in the project.
 ### Install
 `npm i -D husky lint-staged`
