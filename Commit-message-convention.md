@@ -11,3 +11,5 @@
 | test | Adding new test or making changes to existing test |
 
 - Example: chore:remove styled-component package
+### References: 
+- [CommitLint](https://github.com/conventional-changelog/commitlint)
